@@ -1,75 +1,138 @@
-# React + TypeScript + Vite
+# 🌐 Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website showcasing my **skills, projects, experience, and achievements** as a developer.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Portfolio:** [Add your deployed portfolio link here]
 
-## React Compiler
+## 👨‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hi, I'm **Mohit Upadhyay**, a developer passionate about building modern, responsive, and user-friendly web applications.
 
-## Expanding the ESLint configuration
+I enjoy working with frontend technologies, exploring backend development, and continuously improving my problem-solving and software development skills.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* 🎨 Modern and responsive UI
+* 📱 Mobile-friendly design
+* 👨‍💻 About Me section
+* 🛠️ Skills & technologies
+* 💼 Experience
+* 🚀 Projects showcase
+* 🏆 Certificates & achievements
+* 📄 Resume section
+* 📬 Contact section
+* ⚡ Fast and optimized performance
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🛠️ Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Frontend
 
+* React
+* TypeScript
+* JavaScript
+* HTML5
+* CSS3
+* Tailwind CSS
+
+### Tools & Technologies
+
+* Git
+* GitHub
+* VS Code
+* Vite
+* ESLint
+
+## 📂 Project Structure
+
+```text
+Portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.tsx
+│   └── main.tsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Clone the repository
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/yourusername/portfolio.git
 ```
+
+### 2. Navigate to the project
+
+```bash
+cd portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at the local development URL provided by Vite.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📸 Screenshots
+
+Add screenshots of your portfolio here.
+
+```markdown
+![Portfolio Screenshot](./public/portfolio-preview.png)
+```
+
+## 📈 Future Improvements
+
+* [ ] Add dark/light mode
+* [ ] Add more projects
+* [ ] Add animations and micro-interactions
+* [ ] Improve accessibility
+* [ ] Add blog section
+* [ ] Add backend-powered contact form
+
+## 🤝 Connect With Me
+
+* **GitHub:** [Your GitHub Profile](https://github.com/yourusername)
+* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourusername)
+* **Portfolio:** [Your Portfolio](https://yourportfolio.com)
+
+## 📄 License
+
+This project is open source and available under the **MIT License**.
+
+---
+
+⭐ If you like this portfolio, consider giving the repository a star!
