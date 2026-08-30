@@ -1,5 +1,5 @@
-import Navbar  from "./layout/Navbar";
-import  Hero  from "./sections/Hero";
+import Navbar from "./layout/Navbar";
+import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Projects from "./sections/Projects";
 import Skills from "./sections/Skills";
@@ -13,13 +13,14 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
+        {/* <About />
         <Projects />
         <Skills />
         <Testimonials />
-        <Contact />
+        <Contact /> */}
       </main>
-      <Footer />
+      {/* <Footer /> */}
+      
     </div>
   );
 }

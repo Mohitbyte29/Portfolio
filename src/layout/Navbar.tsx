@@ -1,4 +1,7 @@
-import Link from 'react-router-dom'
+import { Menu, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Button } from '../components/Button';
+import { Link } from 'react-router-dom';
 
 const navLinks = [
     { to: '/about', label: 'About' },
@@ -7,22 +10,88 @@ const navLinks = [
     { to: '/contact', label: 'Contact' }
 ]
 
-const Navbar = () => {
-  return (
-    <header>
-        <nav>
-            <a>
-                PM<span>.</span>
-            </a>
+ const Navbar = () => {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
 
-            {navLinks.map((link) => (
-                <Link key={link.to} to={link.to}>
-                    {link.label}
-                </Link>
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return (
+    <header
+      className={`fixed top-0 left-0 right-0 transition-all duration-500 ${
+        isScrolled ? "glass-strong py-3" : "bg-transparent py-5"
+      }  z-50`}
+    >
+      <nav className="container mx-auto px-6 flex items-center justify-between">
+        <Link
+          to="/"
+          className="text-xl font-bold tracking-tight hover:text-primary"
+        >
+          PM<span className="text-primary">.</span>
+        </Link>
+
+        {/* Desktop Nav */}
+        <div className="hidden md:flex items-center gap-1">
+          <div className="glass rounded-full px-2 py-1 flex items-center gap-1">
+            {navLinks.map((link, index) => (
+              <Link
+                to={link.to}
+                key={index}
+                className="px-4 py-2 text-sm text-muted-foreground hover:text-foreground rounded-full hover:bg-surface"
+              >
+                {link.label}
+              </Link>
             ))}
-        </nav>
+          </div>
+        </div>
+
+        {/* CTA Button */}
+        <div className="hidden md:block">
+          <Button className="bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-2 rounded-full text-sm font-medium">
+            Contact Me
+          </Button>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <Button
+          className="md:hidden p-2 text-foreground cursor-pointer"
+          onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </Button>
+      </nav>
+
+      {/* Mobile Menu */}
+      {isMobileMenuOpen && (
+        <div className="md:hidden glass-strong animate-fade-in">
+          <div className="container mx-auto px-6 py-6 flex flex-col gap-4">
+            {navLinks.map((link, index) => (
+              <Link
+                to={link.to}
+                key={index}
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="text-lg text-muted-foreground hover:text-foreground py-2"
+              >
+                {link.label}
+              </Link>
+            ))}
+
+            <Button onClick={() => setIsMobileMenuOpen(false)}>
+              Contact Me
+            </Button>
+          </div>
+        </div>
+      )}
     </header>
-  )
-}
+  );
+};
 
 export default Navbar
