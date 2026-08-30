@@ -1,6 +1,6 @@
 import { Download } from "lucide-react";
 
-export const AnimatedBorderButton = ({ children }) => {
+export const AnimatedBorderButton = ({ children }: { children: React.ReactNode }) => {
   return (
     <button
       className="relative bg-transparent border border-border 

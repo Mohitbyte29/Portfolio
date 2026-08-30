@@ -9,18 +9,17 @@ import Footer from "./layout/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen overflow-x-hidden">
+    <div className="min-h-screen overflow-x-hidden bg-background text-foreground">
       <Navbar />
       <main>
         <Hero />
-        {/* <About />
-        <Projects />
+        <About />
         <Skills />
+        {/*<Projects />
         <Testimonials />
         <Contact /> */}
       </main>
       {/* <Footer /> */}
-      
     </div>
   );
 }
