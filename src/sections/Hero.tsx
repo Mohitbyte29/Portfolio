@@ -10,14 +10,15 @@ import {
 } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
+
 const skills = [
   "React",
-  "Next.js",
   "TypeScript",
   "Node.js",
   "MySQL",
   "MongoDB",
   "Vercel",
+  "Zod",
   "Tailwind CSS",
   "Prisma",
   "Stitch",
@@ -102,16 +103,19 @@ const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
-                { icon: Twitter, href: "#" },
+                { icon: Github, href: "https://github.com/Mohitbyte29/", label: "GitHub" },
+                { icon: Linkedin, href: "https://www.linkedin.com/in/mohit-upadhyay-395a14311/", label: "LinkedIn" },
+                { icon: Twitter, href: "https://x.com/Mohit_Upa29", label: "X / Twitter" },
               ].map((social, idx) => (
                 <a
                   key={idx}
                   href={social.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={social.label}
                   className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
                 >
-                  {<social.icon className="w-5 h-5" />}
+                  <social.icon className="w-5 h-5" />
                 </a>
               ))}
             </div>

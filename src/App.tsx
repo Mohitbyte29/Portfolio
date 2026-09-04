@@ -3,7 +3,7 @@ import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Projects from "./sections/Projects";
 import Skills from "./sections/Skills";
-import  Testimonials from "./sections/Testimonials";
+import  Testimonials from "./sections/Experience";
 import Contact from "./sections/Contact";
 import Footer from "./layout/Footer";
 
@@ -15,9 +15,9 @@ function App() {
         <Hero />
         <About />
         <Skills />
-        {/*<Projects />
-        <Testimonials />
-        <Contact /> */}
+        <Projects />
+        {/* <Experience /> */}
+        <Contact /> 
       </main>
       {/* <Footer /> */}
     </div>
